@@ -6,5 +6,6 @@ public class Main{
         System.out.println("Addition="+sum);
         System.out.println("sub="+(a-b));
         System.out.println("mul="+(a*b));
+        System.out.println("div="+(a/b));
     }
 }
