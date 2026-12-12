@@ -4,7 +4,5 @@ public class Main{
         int b=20;
         int sum=a+b;
         System.out.println("Addition="+sum);
-        System.out.println("Sub="+(a-b));
-        System.out.println("mul="+(a*b));
     }
 }
