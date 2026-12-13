@@ -11,7 +11,7 @@ public class Division {
             System.out.println("Div="+res);
         }
         else{
-            System.out.println("cannot divide by zero");
+            System.out.println("cannot divide by zero fljbljfnlsgn");
         }
 
     }
