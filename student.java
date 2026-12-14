@@ -9,5 +9,6 @@ public class student{
         System.out.println("student name is:"+stuname);
         System.out.println("student marks is:"+marks);
         System.out.println("student course is:"+course);
+        println("student details are:"+stuid+stuname+marks+course);
     }
 }
